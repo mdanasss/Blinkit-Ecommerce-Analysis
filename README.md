@@ -1,13 +1,10 @@
 # 🛒 Blinkit E-commerce Data Analytics Project | Power BI
 
 ## 📌 Project Overview
-
 This project focuses on analyzing Blinkit's business performance through an interactive Power BI dashboard. It explores sales trends, product categories, customer purchasing behavior and customer feedback.
-
 The objective is to transform raw data into meaningful insights using data visualization and business intelligence.
 
 ## 🎯 Project Objectives
-
 - Analyze overall sales performance.
 - Understand sales trends and patterns.
 - Evaluate product category performance.
@@ -17,7 +14,6 @@ The objective is to transform raw data into meaningful insights using data visua
 - Understand customer satisfaction levels.
 
 ## 🛠️ Tools & Technologies
-
 - Microsoft Power BI
 - Power Query
 - DAX (Data Analysis Expressions)
@@ -26,41 +22,24 @@ The objective is to transform raw data into meaningful insights using data visua
 - Data Analysis
 
 ## 📊 Dashboard Preview
-
 The dashboard consists of five interactive pages:
 
 ### 1. Home Page
-
-Landing page providing navigation to different dashboard sections.
-
-![Home Dashboard](Screenshots/Home.png)
+![Home Dashboard](Home.png)
 
 ### 2. Overview
-
-Provides a high-level overview of business performance and key metrics.
-
-![Overview Dashboard](Screenshots/Overview.png)
+![Overview Dashboard](Overview.png)
 
 ### 3. Sales Overview
-
-Explores sales performance, product categories and sales trends.
-
-![Sales Dashboard](Screenshots/Sales.png)
+![Sales Dashboard](Sales.png)
 
 ### 4. Customer Analysis
-
-Examines customer behavior, purchasing patterns and repeat customers.
-
-![Customer Dashboard](Screenshots/Customer.png)
+![Customer Dashboard](Customer.png)
 
 ### 5. Feedback Analysis
-
-Analyzes customer ratings, feedback and sentiment distribution.
-
-![Feedback Dashboard](Screenshots/Feedbacks.png)
+![Feedback Dashboard](Feedbacks.png)
 
 ## ⚙️ Key Features
-
 - Interactive dashboard navigation.
 - Dynamic filters and slicers.
 - Sales performance analysis.
@@ -71,17 +50,18 @@ Analyzes customer ratings, feedback and sentiment distribution.
 - Business performance monitoring.
 
 ## 📁 Repository Contents
-
-| File / Folder | Description |
+| File | Description |
 |---|---|
 | `Blinkit Data Analytics Project.pbix` | Interactive Power BI dashboard |
-| `Screenshots/` | Dashboard screenshots |
+| `Home.png` | Home page screenshot |
+| `Overview.png` | Overview dashboard screenshot |
+| `Sales.png` | Sales dashboard screenshot |
+| `Customer.png` | Customer analysis screenshot |
+| `Feedbacks.png` | Feedback analysis screenshot |
 | `README.md` | Project documentation |
 
 ## 📚 Key Learnings
-
 Through this project, I gained practical experience in:
-
 - Data transformation using Power Query.
 - Creating DAX measures and calculations.
 - Designing interactive Power BI dashboards.
@@ -90,10 +70,9 @@ Through this project, I gained practical experience in:
 - Presenting analytical findings through dashboards.
 
 ## 👨‍💻 About Me
-
 I am an aspiring Data Analyst passionate about exploring data, identifying patterns and transforming raw information into meaningful business insights.
 
-**Technical Skills:** Excel | Power BI | SQL | Power Query | Python
+**Technical Skills:** Excel | Power BI | SQL | Power Query | Python(basic)
 
 ---
 
